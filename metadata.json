@@ -1,12 +1,12 @@
 {
-  "uuid": "discord-voice@alexandr-sol.github.io",
-  "name": "Discord Voice",
+  "uuid": "discord-voice-widget@alexandr-sol.github.io",
+  "name": "Discord Voice Widget & Overlay",
   "description": "Unofficial Discord voice indicator for the GNOME top bar: active speakers, participants, mic/deafen/volume controls, recent and favorite channels, and optional fullscreen overlay. Requires desktop Discord. Authenticates via Discord StreamKit; avatars are downloaded from Discord CDN.",
   "shell-version": [
     "51"
   ],
   "version-name": "2.5.2",
-  "settings-schema": "org.gnome.shell.extensions.discord-voice",
-  "gettext-domain": "discord-voice@alexandr-sol.github.io",
-  "url": "https://github.com/Alexandr-Sol/gnome-discord-voice"
+  "settings-schema": "org.gnome.shell.extensions.discord-voice-widget",
+  "gettext-domain": "discord-voice-widget@alexandr-sol.github.io",
+  "url": "https://github.com/Alexandr-Sol/gnome-discord-voice-widget"
 }

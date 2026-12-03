@@ -1,10 +1,10 @@
-# Russian translation for Discord Voice GNOME Shell extension.
-# Copyright (C) 2026 GNOME Discord Voice contributors
-# This file is distributed under the same license as the Discord Voice package.
+# Russian translation for Discord Voice Widget & Overlay GNOME Shell extension.
+# Copyright (C) 2026 Alexandr-Sol
+# This file is distributed under the same license as the Discord Voice Widget & Overlay package.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: discord-voice 2.5.2\n"
+"Project-Id-Version: discord-voice-widget 2.5.2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 18:59+0400\n"
 "PO-Revision-Date: 2026-12-03 19:00+0400\n"
@@ -88,9 +88,13 @@ msgstr "мс"
 msgid "Not in a voice channel"
 msgstr "Вне голосового канала"
 
-#: extension.js:346 prefs.js:10
+#: extension.js:346
 msgid "Discord Voice"
 msgstr "Discord Voice"
+
+#: prefs.js:10
+msgid "Discord Voice Widget & Overlay"
+msgstr "Discord Voice Widget & Overlay"
 
 #: extension.js:348
 msgid "Speaking"
@@ -167,11 +171,11 @@ msgstr "Индикатор Discord"
 #: prefs.js:13
 #, javascript-format
 msgid ""
-"Unofficial GNOME Shell port of Noctalia Discord Voice by raycursive. Version "
-"%s · GNOME 51."
+"Unofficial Discord voice indicator and fullscreen overlay for GNOME Shell. "
+"Version %s · GNOME 51."
 msgstr ""
-"Неофициальный порт Noctalia Discord Voice от raycursive для GNOME Shell. "
-"Версия %s · GNOME 51."
+"Неофициальный голосовой индикатор Discord и полноэкранный оверлей для "
+"GNOME Shell. Версия %s · GNOME 51."
 
 #: prefs.js:17
 msgid "Panel alignment"

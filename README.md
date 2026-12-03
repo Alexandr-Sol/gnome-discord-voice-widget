@@ -1,11 +1,10 @@
-# Discord Voice for GNOME Shell
+# Discord Voice Widget & Overlay for GNOME Shell
 
-Unofficial Discord voice indicator for GNOME Shell 51, written in GJS.  
-Ported from the [Noctalia Discord Voice](https://github.com/noctalia-dev/community-plugins/tree/main/discord-voice) plugin by raycursive.
+Unofficial Discord voice indicator and fullscreen overlay for GNOME Shell 51, written in GJS.
 
 ## Features
 
-- **Top bar indicator**: displays your mute/deafen/connection status, optional channel name, and participant avatars (always visible or only while speaking, with mute/deafen badges).
+- **Top bar widget**: displays your mute/deafen/connection status, optional channel name, and participant avatars (always visible or only while speaking, with mute/deafen badges).
 - **Popup menu**:
   - Call ping and duration, quick Discord authorization, and leave-channel action.
   - Participant list with local mute toggle and per-user volume slider (0–200%), plus self mic mute, deafen, and input volume (0–100%).
@@ -39,15 +38,15 @@ gnome-extensions pack --force \
 Install locally:
 
 ```sh
-gnome-extensions install --force discord-voice@alexandr-sol.github.io.shell-extension.zip
+gnome-extensions install --force discord-voice-widget@alexandr-sol.github.io.shell-extension.zip
 ```
 
-Log out and back into your GNOME session, then enable **Discord Voice** in Extensions.
+Log out and back into your GNOME session, then enable **Discord Voice Widget & Overlay** in Extensions.
 
 ## Usage
 
 1. Start desktop Discord.
-2. Open the Discord Voice indicator menu in the GNOME top bar and click **Authorize Discord**.
+2. Open the widget menu in the GNOME top bar and click **Authorize Discord**.
 3. Confirm the authorization request inside Discord.
 
 ## Architecture, Privacy & Data
@@ -58,9 +57,8 @@ Log out and back into your GNOME session, then enable **Discord Voice** in Exten
 - **Local Storage**:
   - `$XDG_STATE_HOME/gnome-discord-voice/` (`0700`): `token.json` and `channels.json` (`0600`, written atomically).
   - `$XDG_CACHE_HOME/gnome-discord-voice/avatars/`: cached participant avatars.
-  - GSettings: `/org/gnome/shell/extensions/discord-voice/`.
+  - GSettings: `/org/gnome/shell/extensions/discord-voice-widget/`.
 
-## Attribution & License
+## License
 
-- GJS GNOME Shell extension and bridge (`*.js`, `stylesheet.css`): licensed under **GPL-3.0-or-later** (see [COPYING](COPYING)).
-- Original Noctalia Discord Voice plugin by **raycursive** and Noctalia community-plugins contributors (MIT-licensed, see [LICENSE](LICENSE)).
+Licensed under **GPL-3.0-or-later** (see [COPYING](COPYING) and [LICENSE](LICENSE)).

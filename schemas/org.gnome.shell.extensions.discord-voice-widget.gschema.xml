@@ -1,5 +1,5 @@
 <schemalist>
-  <schema id="org.gnome.shell.extensions.discord-voice" path="/org/gnome/shell/extensions/discord-voice/">
+  <schema id="org.gnome.shell.extensions.discord-voice-widget" path="/org/gnome/shell/extensions/discord-voice-widget/">
     <key name="panel-alignment" type="i"><range min="0" max="2"/><default>2</default><summary>Panel section: left, center, or right</summary></key>
     <key name="panel-position" type="i"><range min="0" max="1000"/><default>0</default><summary>Order within the selected panel section, starting from 0</summary></key>
     <key name="avatar-display" type="i"><range min="0" max="1"/><default>0</default><summary>Avatars: only while speaking or always</summary></key>

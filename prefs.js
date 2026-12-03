@@ -7,10 +7,10 @@ import {ExtensionPreferences, gettext as _} from 'resource:///org/gnome/Shell/Ex
 export default class DiscordVoicePreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
-        const page = new Adw.PreferencesPage({title: _('Discord Voice'), icon_name: 'audio-headset-symbolic'});
+        const page = new Adw.PreferencesPage({title: _('Discord Voice Widget & Overlay'), icon_name: 'audio-headset-symbolic'});
         const group = new Adw.PreferencesGroup({
             title: _('Discord Indicator'),
-            description: _('Unofficial GNOME Shell port of Noctalia Discord Voice by raycursive. Version %s · GNOME 51.')
+            description: _('Unofficial Discord voice indicator and fullscreen overlay for GNOME Shell. Version %s · GNOME 51.')
                 .replace('%s', this.metadata['version-name']),
         });
         const alignment = new Adw.ComboRow({
