@@ -79,7 +79,7 @@ export default class DiscordVoice extends Extension {
         this._avatars = new Map();
         this._widgetWidth = -1;
         this._icons = {
-            voice: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/voice-symbolic.svg`)}),
+            discord: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/discord-symbolic.svg`)}),
             mute: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/mic-off-symbolic.svg`)}),
             deaf: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/deaf-symbolic.svg`)}),
             muteFlat: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/mic-off-plain-symbolic.svg`)}),
@@ -87,7 +87,7 @@ export default class DiscordVoice extends Extension {
             network: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/network-poor-symbolic.svg`)}),
             warning: new Gio.FileIcon({file: Gio.File.new_for_path(`${this.path}/icons/warning-symbolic.svg`)}),
         };
-        this._icon = new St.Icon({gicon: this._icons.voice, style_class: 'discord-voice-panel-icon'});
+        this._icon = new St.Icon({gicon: this._icons.discord, style_class: 'discord-voice-panel-icon'});
         this._speakers = new St.BoxLayout({style_class: 'discord-voice-speakers',
             y_align: Clutter.ActorAlign.CENTER});
         this._label = new St.Label({text: 'Discord', y_align: Clutter.ActorAlign.CENTER});
@@ -293,7 +293,7 @@ export default class DiscordVoice extends Extension {
         // The Discord glyph stands in until the microphone or sound is switched off.
         // Our own mute wins over the network badge: it is why others can't hear us, and yellow still tells of the network.
         this._setPanelValue(this._icon, 'gicon', state?.voice?.deaf ? this._icons.deaf
-            : muted ? this._icons.mute : poor ? this._icons.network : this._icons.voice);
+            : muted ? this._icons.mute : poor ? this._icons.network : this._icons.discord);
         // All three badges are round like the avatars.
         const dsize = Math.max(16, Main.panel.height - 14);
         this._icon.style = `icon-size: ${dsize}px;`;
