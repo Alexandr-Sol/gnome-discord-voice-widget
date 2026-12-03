@@ -1,0 +1,76 @@
+.discord-voice-participants { max-height: 340px; min-width: 360px; }
+.discord-voice-participant-row { padding: 0; }
+/* Keep corners fixed while the clipped panel opens or closes. */
+.discord-voice-person { spacing: 8px; transition-duration: 0ms; }
+.discord-voice-disclosure { padding: 0; }
+.discord-voice-identity { spacing: 10px; }
+.discord-voice-volume { spacing: 8px; }
+.discord-voice-reveal { margin: 0; border-width: 0; }
+.discord-voice-speaking { color: #57e389; }
+.discord-voice-error { color: #f6d32d; max-width: 400px; }
+.discord-voice-volume-value { min-width: 48px; text-align: right; }
+.discord-voice-panel-box { spacing: 6px; }
+.discord-voice-panel-icon { icon-size: 16px; padding: 0; margin: 0; }
+.discord-voice-speakers { spacing: 4px; }
+.discord-voice-panel-avatar {
+    width: 16px; height: 16px; border-radius: 999px; background-color: rgba(255, 255, 255, 0.12);
+}
+/* A muted participant's avatar grows a tail with a flat glyph; same height, so it reads as one shape. */
+.discord-voice-panel-person { border-radius: 999px; }
+.discord-voice-panel-person.muted { background-color: rgba(255, 255, 255, 0.18); }
+.discord-voice-panel-status { color: inherit; }
+.discord-voice-avatar-icon { icon-size: 14px; padding: 0; margin: 0; }
+.discord-voice-metrics { margin-left: 18px; font-size: 0.9em; }
+.discord-voice-control { min-width: 16px; min-height: 16px; padding: 8px; border-radius: 999px; }
+/* GNOME's submenu height animation counts the bottom margin twice. */
+.popup-sub-menu.discord-voice-recent-menu { margin-bottom: 0; }
+
+/* Same shape as GNOME's screen-sharing indicator (full panel height, 3px inset). The accent lives in
+   background-color so hover/press can lay a single translucent shadow on top: St keeps only one box-shadow,
+   and the accent follows the theme, so lighter shades can't be precomputed like GNOME does. */
+#panel .panel-button.discord-voice-button {
+    border-radius: 999px; color: -st-accent-fg-color; -minimum-hpadding: 6px; -natural-hpadding: 6px;
+    background-color: -st-accent-color;
+    /* Lets the pill fade to warning yellow and back instead of snapping. */
+    transition-duration: 300ms;
+}
+/* Text needs more air at the edges than a round avatar or icon. */
+#panel .panel-button.discord-voice-button.with-label { -minimum-hpadding: 10px; -natural-hpadding: 10px; }
+/* Lighter on hover and press, with GNOME's own panel-button overlay strengths. */
+#panel .panel-button.discord-voice-button:hover, #panel .panel-button.discord-voice-button:focus {
+    box-shadow: inset 0 0 0 100px rgba(255, 255, 255, 0.17);
+}
+#panel .panel-button.discord-voice-button:active, #panel .panel-button.discord-voice-button:checked {
+    box-shadow: inset 0 0 0 100px rgba(255, 255, 255, 0.28);
+}
+#panel .panel-button.discord-voice-button:active:hover, #panel .panel-button.discord-voice-button:checked:hover {
+    box-shadow: inset 0 0 0 100px rgba(255, 255, 255, 0.32);
+}
+#panel .panel-button.discord-voice-button:idle {
+    color: #ffffff; background-color: transparent; box-shadow: inset 0 0 0 100px transparent;
+}
+#panel .panel-button.discord-voice-button:idle:hover, #panel .panel-button.discord-voice-button:idle:checked {
+    box-shadow: inset 0 0 0 100px rgba(255, 255, 255, 0.1);
+}
+
+/* Authorization needed: the same pill in GNOME's warning yellow with a dark glyph; hover/press reuse the overlays above. */
+#panel .panel-button.discord-voice-button.warning { color: rgba(0, 0, 0, 0.8); background-color: #f6d32d; }
+
+/* Fullscreen overlay: quiet by design. Speakers are shown at full opacity and silent ones dimmed;
+   names stay neutral and slightly translucent so nothing bright competes with the game.
+   Sizes are in em: overlay.js sets the root font size from the screen height (1em ≈ 13px at 1080p). */
+.discord-voice-overlay { spacing: 0.3em; }
+.discord-voice-overlay-row {
+    spacing: 0.45em; padding: 0.25em 0.7em 0.25em 0.25em; border-radius: 999px;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.discord-voice-overlay-avatar {
+    width: 2em; height: 2em; border-radius: 999px; background-color: rgba(255, 255, 255, 0.12);
+}
+.discord-voice-overlay-avatar-icon { icon-size: 1.4em; color: rgba(255, 255, 255, 0.85); }
+.discord-voice-overlay-nick { color: rgba(255, 255, 255, 0.85); }
+/* Soft red: readable as "off" at a glance without flashing like an alert. */
+.discord-voice-overlay-status { icon-size: 1.25em; color: rgba(246, 97, 81, 0.9); }
+.discord-voice-overlay-ping { padding-left: 0.6em; }
+.discord-voice-overlay-ping-icon { icon-size: 1.25em; color: rgba(246, 211, 45, 0.9); }
+.discord-voice-overlay-ping-label { color: rgba(246, 211, 45, 0.9); }

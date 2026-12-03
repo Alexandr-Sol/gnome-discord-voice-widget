@@ -1,0 +1,325 @@
+# Russian translation for Discord Voice GNOME Shell extension.
+# Copyright (C) 2026 GNOME Discord Voice contributors
+# This file is distributed under the same license as the Discord Voice package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: discord-voice 2.5.2\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 18:59+0400\n"
+"PO-Revision-Date: 2026-12-03 19:00+0400\n"
+"Last-Translator: Alexandr-Sol\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: extension.js:50 extension.js:119
+msgid "Starting…"
+msgstr "Запуск…"
+
+#: extension.js:51
+msgid "Connecting to Discord…"
+msgstr "Подключение к Discord…"
+
+#: extension.js:52
+msgid "Discord is not running"
+msgstr "Discord не запущен"
+
+#: extension.js:53 extension.js:349
+msgid "Authorization required"
+msgstr "Нужна авторизация"
+
+#: extension.js:54
+msgid "Confirm prompt in Discord"
+msgstr "Подтверди запрос в Discord"
+
+#: extension.js:55
+msgid "Authorizing…"
+msgstr "Авторизация…"
+
+#: extension.js:56
+msgid "Discord connected"
+msgstr "Discord подключён"
+
+#: extension.js:57
+msgid "Connection error"
+msgstr "Ошибка подключения"
+
+#: extension.js:127
+msgid "Authorize Discord"
+msgstr "Авторизовать Discord"
+
+#: extension.js:128 extension.js:346
+msgid "Participants"
+msgstr "Участники"
+
+#: extension.js:137
+msgid "No voice connection"
+msgstr "Нет голосового подключения"
+
+#: extension.js:139
+msgid "Recent channels"
+msgstr "Недавние каналы"
+
+#: extension.js:148
+msgid "Settings"
+msgstr "Настройки"
+
+#: extension.js:149
+msgid "Leave voice channel"
+msgstr "Выйти из голосового канала"
+
+#: extension.js:240 overlay.js:120
+msgid "No route"
+msgstr "Нет маршрута"
+
+#: extension.js:241
+msgid "Connecting…"
+msgstr "Подключение…"
+
+#: extension.js:244 overlay.js:120
+msgid "ms"
+msgstr "мс"
+
+#: extension.js:250
+msgid "Not in a voice channel"
+msgstr "Вне голосового канала"
+
+#: extension.js:346 prefs.js:10
+msgid "Discord Voice"
+msgstr "Discord Voice"
+
+#: extension.js:348
+msgid "Speaking"
+msgstr "Говорят"
+
+#: extension.js:350
+msgid "Poor connection"
+msgstr "Плохое соединение"
+
+#: extension.js:351 extension.js:579
+msgid "Deafened"
+msgstr "Звук выключен"
+
+#: extension.js:352
+msgid "Muted"
+msgstr "Микрофон выключен"
+
+#: extension.js:404 extension.js:587
+msgid "sound off"
+msgstr "звук выкл."
+
+#: extension.js:404 extension.js:586
+msgid "mic off"
+msgstr "микрофон выкл."
+
+#: extension.js:522
+msgid "Microphone"
+msgstr "Микрофон"
+
+#: extension.js:522
+msgid "Volume"
+msgstr "Громкость"
+
+#: extension.js:574
+msgid "Microphone muted"
+msgstr "Микрофон выключен"
+
+#: extension.js:574
+msgid "Microphone active"
+msgstr "Микрофон включён"
+
+#: extension.js:575
+msgid "unmute participant"
+msgstr "включить звук участника"
+
+#: extension.js:575
+msgid "mute participant locally"
+msgstr "заглушить участника для себя"
+
+#: extension.js:579
+msgid "Sound active"
+msgstr "Звук включён"
+
+#: extension.js:585 extension.js:589
+msgid "speaking"
+msgstr "говорит"
+
+#: extension.js:588
+msgid "muted for you"
+msgstr "заглушён для вас"
+
+#: extension.js:643
+msgid "Favorite"
+msgstr "В избранном"
+
+#: extension.js:643
+msgid "Not in favorites"
+msgstr "Не в избранном"
+
+#: prefs.js:12
+msgid "Discord Indicator"
+msgstr "Индикатор Discord"
+
+#: prefs.js:13
+#, javascript-format
+msgid ""
+"Unofficial GNOME Shell port of Noctalia Discord Voice by raycursive. Version "
+"%s · GNOME 51."
+msgstr ""
+"Неофициальный порт Noctalia Discord Voice от raycursive для GNOME Shell. "
+"Версия %s · GNOME 51."
+
+#: prefs.js:17
+msgid "Panel alignment"
+msgstr "Привязка к панели"
+
+#: prefs.js:18
+msgid "Left"
+msgstr "Слева"
+
+#: prefs.js:18
+msgid "Center"
+msgstr "По центру"
+
+#: prefs.js:18
+msgid "Right"
+msgstr "Справа"
+
+#: prefs.js:23
+msgid "Widget order"
+msgstr "Порядок виджета"
+
+#: prefs.js:24
+msgid ""
+"0 — first on the left in the chosen panel section; a large number puts it at "
+"the end."
+msgstr ""
+"0 — первый слева в выбранной части панели; большое число — в конце."
+
+#: prefs.js:31
+msgid "Participant avatars"
+msgstr "Аватарки участников"
+
+#: prefs.js:32 prefs.js:65
+msgid "Only while speaking"
+msgstr "Только во время речи"
+
+#: prefs.js:32 prefs.js:65
+msgid "Always"
+msgstr "Всегда"
+
+#: prefs.js:37
+msgid "Icon reveal direction"
+msgstr "Направление появления иконок"
+
+#: prefs.js:38
+msgid ""
+"Leftward — icons expand in place; Rightward — icons slide out with the "
+"widget edge."
+msgstr ""
+"Влево — иконки раскрываются на месте, Вправо — выезжают вместе с краем "
+"виджета."
+
+#: prefs.js:39
+msgid "Leftward"
+msgstr "Влево"
+
+#: prefs.js:39
+msgid "Rightward"
+msgstr "Вправо"
+
+#: prefs.js:44
+msgid "Channel name in panel"
+msgstr "Название канала в панели"
+
+#: prefs.js:45
+msgid "Hide indicator outside voice channel"
+msgstr "Скрывать индикатор вне голосового канала"
+
+#: prefs.js:46
+msgid "Overlay over fullscreen apps"
+msgstr "Оверлей поверх полноэкранных приложений"
+
+#: prefs.js:53
+msgid "Overlay position"
+msgstr "Положение оверлея"
+
+#: prefs.js:55
+msgid "Top left"
+msgstr "Слева сверху"
+
+#: prefs.js:55
+msgid "Center left"
+msgstr "Слева по центру"
+
+#: prefs.js:55
+msgid "Bottom left"
+msgstr "Слева снизу"
+
+#: prefs.js:56
+msgid "Top right"
+msgstr "Справа сверху"
+
+#: prefs.js:56
+msgid "Center right"
+msgstr "Справа по центру"
+
+#: prefs.js:56
+msgid "Bottom right"
+msgstr "Справа снизу"
+
+#: prefs.js:57
+msgid "Top center"
+msgstr "Сверху по центру"
+
+#: prefs.js:57
+msgid "Bottom center"
+msgstr "Снизу по центру"
+
+#: prefs.js:64
+msgid "Overlay participants"
+msgstr "Участники в оверлее"
+
+#: prefs.js:72
+msgid "Connection"
+msgstr "Подключение"
+
+#: prefs.js:73
+msgid ""
+"Launch desktop Discord, open the indicator menu, and click \"Authorize "
+"Discord\". Confirm the prompt in Discord. The token is stored locally with "
+"0600 permissions and must be re-authorized once it expires."
+msgstr ""
+"Запусти настольный Discord, открой меню индикатора и нажми «Авторизовать "
+"Discord». Подтверди запрос в Discord. Токен хранится локально с правами "
+"0600. После истечения токена авторизацию нужно повторить."
+
+#: bridge.js:16
+msgid "Discord bridge is not responding. Restarting…"
+msgstr "Мост Discord не отвечает. Перезапуск…"
+
+#: bridge.js:46
+msgid "Command rejected"
+msgstr "Команда отклонена"
+
+#: bridge.js:51
+#, javascript-format
+msgid "Bridge error: %s"
+msgstr "Ошибка моста: %s"
+
+#: bridge.js:62
+msgid "Discord bridge stopped. Reconnecting…"
+msgstr "Мост Discord остановлен. Повторное подключение…"
+
+#: bridge.js:67
+#, javascript-format
+msgid "Failed to start GJS: %s"
+msgstr "Не удалось запустить GJS: %s"
+
+#: bridge.js:86
+msgid "Discord bridge is not running yet"
+msgstr "Мост Discord ещё не запущен"
