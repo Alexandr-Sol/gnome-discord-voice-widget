@@ -2,6 +2,12 @@
 
 Unofficial Discord voice indicator and fullscreen overlay for GNOME Shell 51, written in GJS.
 
+## Screenshots
+
+| Top bar widget & popup menu | Fullscreen participant overlay |
+| --- | --- |
+| <img src="screenshots/widget.png" width="380" alt="Top bar widget and popup menu"> | <img src="screenshots/overlay.png" width="260" alt="Fullscreen participant overlay"> |
+
 ## Features
 
 - **Top bar widget**: displays your mute/deafen/connection status, optional channel name, and participant avatars (always visible or only while speaking, with mute/deafen badges).
